@@ -4,6 +4,9 @@ Entry in the AE Astra 6.3 math hackathon, December 2026. Author: Stijn Servaes, 
 
 Write-up: [`writeup.pdf`](writeup.pdf)
 
+Video: [watch in the browser](https://ae-hackathons.github.io/smallest-incomparable-cube/) (2:37, with captions; file
+[`video/video.mp4`](video/video.mp4), subtitles [`video/video.srt`](video/video.srt))
+
 No cube of side 1 to 9 can be cut into two or more integer boxes that are pairwise incomparable (no box fits inside
 another, even after turning it), while the 10 x 10 x 10 cube can; I prove this in Lean 4 as
 `AstraMath.Incomparable.smallest_incomparable_cube : SmallestIncomparableCube`, with no axioms beyond Lean's standard
