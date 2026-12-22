@@ -1,0 +1,20 @@
+# claim run, variant=main, started 2026-12-20 14:54:44
+$ src/recheck 1 1 1 --first --print   [rc=0, wall 0.05s]
+{"type":"summary","dims":[1,1,1],"mutate":0,"audit":0,"job":-1,"shapes":1,"nodes":1,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 2 2 2 --first --print   [rc=0, wall 0.06s]
+{"type":"summary","dims":[2,2,2],"mutate":0,"audit":0,"job":-1,"shapes":4,"nodes":1,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 3 3 3 --first --print   [rc=0, wall 0.05s]
+{"type":"summary","dims":[3,3,3],"mutate":0,"audit":0,"job":-1,"shapes":10,"nodes":27,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 4 4 4 --first --print   [rc=0, wall 0.05s]
+{"type":"summary","dims":[4,4,4],"mutate":0,"audit":0,"job":-1,"shapes":20,"nodes":217,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 5 5 5 --first --print   [rc=0, wall 0.05s]
+{"type":"summary","dims":[5,5,5],"mutate":0,"audit":0,"job":-1,"shapes":35,"nodes":1340,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 6 6 6 --first --print   [rc=0, wall 0.06s]
+{"type":"summary","dims":[6,6,6],"mutate":0,"audit":0,"job":-1,"shapes":56,"nodes":12756,"solutions":0,"seconds":0.003,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 7 7 7 --first --print   [rc=0, wall 0.11s]
+{"type":"summary","dims":[7,7,7],"mutate":0,"audit":0,"job":-1,"shapes":84,"nodes":155635,"solutions":0,"seconds":0.055,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 8 8 8 --first --print   [rc=0, wall 1.38s]
+{"type":"summary","dims":[8,8,8],"mutate":0,"audit":0,"job":-1,"shapes":120,"nodes":2258248,"solutions":0,"seconds":1.320,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 9 9 9 --first --print   [rc=0, wall 36.43s]
+{"type":"summary","dims":[9,9,9],"mutate":0,"audit":0,"job":-1,"shapes":165,"nodes":48587228,"solutions":0,"seconds":36.364,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+# finished 2026-12-20 14:55:22

@@ -1,0 +1,21 @@
+{
+  "dims": [
+    8,
+    8,
+    8
+  ],
+  "extra": [
+    "--print"
+  ],
+  "root_candidates": 511,
+  "jobs_reported": 511,
+  "jobs_complete": 511,
+  "jobs_timed_out": 0,
+  "nodes_total_including_root": 2258248,
+  "solutions_total": 0,
+  "cpu_seconds_sum_of_jobs": 1.343,
+  "max_job_seconds": 0.032,
+  "wall_seconds": 1.169,
+  "workers": 6,
+  "all_jobs_complete": true
+}

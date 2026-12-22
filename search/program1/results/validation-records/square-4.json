@@ -1,0 +1,8 @@
+{
+  "name": "square-4",
+  "status": "PASS",
+  "detail": "{'type': 'stats', 'dimension': 2, 'container': [4, 4, 1], 'symmetry': 1, 'volume_prune': 1, 'fit_prune': 1, 'mutant': 0, 'nodes': 11, 'tilings': 0, 'volume_prunes': 9, 'shape_sets': 0, 'seconds': 3e-06, 'nodes_per_second': 3666354.2, 'status': 'done'}",
+  "commands": [
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 4 4 --count-all --seconds 180"
+  ]
+}

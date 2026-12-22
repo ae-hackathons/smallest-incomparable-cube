@@ -1,0 +1,13 @@
+{
+  "directory": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/runs/n7-20261220T173240.059907Z",
+  "status": "done",
+  "expected_prefixes": 5728,
+  "completed_prefixes": 5728,
+  "missing_prefixes": [],
+  "duplicate_completions": 0,
+  "nodes": 547992,
+  "tilings": 0,
+  "exit_codes": [
+    0
+  ]
+}

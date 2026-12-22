@@ -1,0 +1,27 @@
+{
+  "revision": "472c202635735a85e6c721d7cb2b082105c46afd",
+  "options": {
+    "n": 7,
+    "workers": 1,
+    "depth": 2,
+    "seconds": 7200.0,
+    "first": false
+  },
+  "source_hashes": {
+    "KernelBench.lean": "4a194c33fdada8264ee59af8b6e8540539c52c0b2255d0d91ffb073ec252a6ca",
+    "check.py": "9126bf63137049e92e5ed81994a0fefe692ca43647ce9c463e5209b9477bc44d",
+    "project_runtime.py": "9cea230aa180586903f8eeeed719ef52bda1244be71e5d93fba952e8f6ef3630",
+    "run_validations.sh": "1d43def7501a012bc48c161fb4856bb4d03938e81b04041ec41b2ef4b9a15079",
+    "incomp": "ddbfe155ea0fd844255d8d96dbee62f523c81d9d7f510e37511de0688abac201",
+    "enum_indep.py": "ed43314d14269737d6c9f7ebc0fcf8a04a8451cf3aca1279d498427d5ce3b92d",
+    "README.md": "6f8ad35f6d31a935221a97b0d834e1ee375fdc6f71d1983c93ecadfe63963855",
+    "split_manifest.py": "b9eb036d2d0f44b0d306052defec75cb3632958cba6cb16b7c396430e2951529",
+    "incomp.c": "c6afd7890e295ff743719cf55e21d3d6b9fd35d89094a0957c983991c213341c",
+    "find_known.py": "a45ab4b3562b54e9495695e74ef5c9d85a31e18e7afcd40c459f0ddce47bb39d",
+    "main.py": "65eed24c77466fd36331462a6b9a0d27ae9fd2b70f5f85bbca50830e5d8dfb39",
+    "incomp-sanitize": "048a0c5b06506ba48c6df37b1e98a5d5766198e636ae2a42aec878482a3b5827",
+    "run_validations.py": "16f6bf27f361b0e7a6aeb75618327285ef7e4e2506bc62a1bf89d8a51b289aa5",
+    "launch_parallel.py": "90c51d3e0ba6a3119e812b097e0a4dec9801ff000f5cd0542702f7e658a2afd3",
+    "write_report.py": "7a78880ed8798ea58a891dee4dc53e307a0fdb206a84ecbc10c03f4bb60af41d"
+  }
+}

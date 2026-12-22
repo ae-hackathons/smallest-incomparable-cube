@@ -1,0 +1,2 @@
+{"type":"tiling","dims":[10,10,10],"boxes":[[0,0,0,4,5,8],[0,0,8,10,5,2],[0,5,0,4,4,10],[4,5,3,6,4,7],[4,0,3,6,5,5],[4,0,0,6,9,3],[0,9,0,10,1,10]]}
+{"type":"summary","dims":[10,10,10],"mutate":0,"audit":0,"job":743,"shapes":220,"nodes":65651,"solutions":1,"seconds":0.122,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}

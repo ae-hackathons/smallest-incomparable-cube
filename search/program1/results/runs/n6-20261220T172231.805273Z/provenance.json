@@ -1,0 +1,24 @@
+{
+  "revision": "c68e42f8644932a357a3748ff03a666dff0e712b",
+  "options": {
+    "n": 6,
+    "workers": 16,
+    "depth": 2,
+    "seconds": 30.0,
+    "first": false
+  },
+  "source_hashes": {
+    "KernelBench.lean": "4a194c33fdada8264ee59af8b6e8540539c52c0b2255d0d91ffb073ec252a6ca",
+    "check.py": "9126bf63137049e92e5ed81994a0fefe692ca43647ce9c463e5209b9477bc44d",
+    "project_runtime.py": "d9874ea6f39c51258d49c77d7ded09a28a21c508b9c9bddff48bf890100855e9",
+    "run_validations.sh": "4f5306f29ff20f7dc7e569fd36fecec6eb1ecfa4c52a8268a7ef2c3aa67f2863",
+    "incomp": "f904aff340954ab0b0c794d05f7683b1932fcc7240e12ea6a9603df4bf77da3a",
+    "enum_indep.py": "ed43314d14269737d6c9f7ebc0fcf8a04a8451cf3aca1279d498427d5ce3b92d",
+    "split_manifest.py": "b9eb036d2d0f44b0d306052defec75cb3632958cba6cb16b7c396430e2951529",
+    "incomp.c": "cc158d8ee2e030093c12df91749111dcbfd61115c1e34500f6f7a4456ddd00ec",
+    "main.py": "65eed24c77466fd36331462a6b9a0d27ae9fd2b70f5f85bbca50830e5d8dfb39",
+    "incomp-sanitize": "8ecc235d26126ae4a39e517288f148a4beee4dc8539bb135cf531a44faf7b7c4",
+    "run_validations.py": "8bd2aedd509e9a61850a8dea71bf46323e7385805f0dff14e2852be11ea61425",
+    "launch_parallel.py": "4489db44cdc79b13124226a93a4f4dfa99a1e565b195c9ac9264a795bfeca9f5"
+  }
+}

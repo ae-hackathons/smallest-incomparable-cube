@@ -1,0 +1,31 @@
+# Lean build output (Lake)
+.lake/
+lean/.lake/
+lean/build/
+
+# Generated side-9 sources: unpack lean/side9-sources.tar.xz or run scripts/regenerate_side9.sh
+lean/AstraMath/Incomparable/Side9/
+lean/.side9-sources.tar.xz.partial
+# a side-9 archive too large for git, held to attach as a release asset
+release-assets/
+
+# Compiled search programs
+search/program1/src/incomp
+search/program1/src/incomp-sanitize
+search/program2/src/recheck
+*.o
+*.dSYM/
+a.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

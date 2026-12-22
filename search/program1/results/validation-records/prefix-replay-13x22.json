@@ -1,0 +1,11 @@
+{
+  "name": "prefix-replay-13x22",
+  "status": "PASS",
+  "detail": "All 8 prefixes checked, with each pruning configuration.",
+  "commands": [
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 13 22 --count-all --replay '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/witnesses/13x22.json' --seconds 30",
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 13 22 --count-all --replay '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/witnesses/13x22.json' --no-prune volume --seconds 30",
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 13 22 --count-all --replay '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/witnesses/13x22.json' --no-prune fit --seconds 30",
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 13 22 --count-all --replay '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/witnesses/13x22.json' --no-prune all --seconds 30"
+  ]
+}

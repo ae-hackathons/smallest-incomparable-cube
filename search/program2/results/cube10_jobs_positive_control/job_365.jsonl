@@ -1,0 +1,3 @@
+{"type":"tiling","dims":[10,10,10],"boxes":[[0,0,0,6,7,4],[0,7,0,6,3,9],[0,2,9,10,8,1],[0,0,4,10,2,6],[6,0,0,4,10,4],[6,2,4,4,8,5],[0,2,4,6,5,5]]}
+{"type":"tiling","dims":[10,10,10],"boxes":[[0,0,0,6,7,4],[0,7,0,6,3,9],[0,0,9,10,10,1],[6,0,0,4,10,4],[6,2,4,4,8,5],[0,0,4,10,2,5],[0,2,4,6,5,5]]}
+{"type":"summary","dims":[10,10,10],"mutate":0,"audit":0,"job":365,"shapes":220,"nodes":201199,"solutions":2,"seconds":0.330,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}

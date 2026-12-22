@@ -1,0 +1,15 @@
+11433 non-search side-9 modules to rebuild from source; 7153 search modules taken from the run
+copying the run's compiled library ...
+removed 11433 non-search side-9 oleans from the copy
+11433 non-search side-9 modules to rebuild from source; 7153 search modules taken from the run
+FAILED AstraMath.Incomparable.Side9.Pack3141Defs
+rebuilt 11427 of 11433; failed 1
+11433 non-search side-9 modules to rebuild from source; 7153 search modules taken from the run
+rebuilt 11433 of 11433; failed 0
+def AstraMath.Incomparable.SmallestIncomparableCube : Prop :=
+(∃ T, AstraMath.Incomparable.IsIncomparableTiling 10 T ∧ AstraMath.Incomparable.IsNontrivial 10 T) ∧
+  ∀ (n : ℕ),
+    1 ≤ n → n < 10 → ∀ (T : Finset AstraMath.Incomparable.Box), ¬AstraMath.Incomparable.IsIncomparableTiling n T
+AstraMath.Incomparable.smallest_incomparable_cube : AstraMath.Incomparable.SmallestIncomparableCube
+'AstraMath.Incomparable.smallest_incomparable_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+

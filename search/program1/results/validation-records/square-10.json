@@ -1,0 +1,8 @@
+{
+  "name": "square-10",
+  "status": "PASS",
+  "detail": "{'type': 'stats', 'dimension': 2, 'container': [10, 10, 1], 'symmetry': 1, 'volume_prune': 1, 'fit_prune': 1, 'mutant': 0, 'nodes': 1964, 'tilings': 0, 'volume_prunes': 1700, 'shape_sets': 0, 'seconds': 9.1e-05, 'nodes_per_second': 21582418.9, 'status': 'done'}",
+  "commands": [
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 2 10 10 --count-all --seconds 180"
+  ]
+}

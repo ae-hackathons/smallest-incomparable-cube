@@ -1,0 +1,2 @@
+{"dims": [22, 13, 1], "mode": "incomparable", "tilings": 4, "seconds": 66.42}
+python3 src/bruteforce.py 22 13 1 incomparable  66.24s user 0.08s system 99% cpu 1:06.44 total

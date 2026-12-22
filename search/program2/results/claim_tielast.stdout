@@ -1,0 +1,9 @@
+{"n": 1, "variant": "tielast", "rc": 0, "nodes": 1, "tilings": 0, "search_seconds": 0.0, "wall_seconds": 0.026, "complete": true, "stopped_at_first": false}
+{"n": 2, "variant": "tielast", "rc": 0, "nodes": 1, "tilings": 0, "search_seconds": 0.0, "wall_seconds": 0.005, "complete": true, "stopped_at_first": false}
+{"n": 3, "variant": "tielast", "rc": 0, "nodes": 27, "tilings": 0, "search_seconds": 0.0, "wall_seconds": 0.006, "complete": true, "stopped_at_first": false}
+{"n": 4, "variant": "tielast", "rc": 0, "nodes": 217, "tilings": 0, "search_seconds": 0.0, "wall_seconds": 0.005, "complete": true, "stopped_at_first": false}
+{"n": 5, "variant": "tielast", "rc": 0, "nodes": 1340, "tilings": 0, "search_seconds": 0.0, "wall_seconds": 0.005, "complete": true, "stopped_at_first": false}
+{"n": 6, "variant": "tielast", "rc": 0, "nodes": 12756, "tilings": 0, "search_seconds": 0.003, "wall_seconds": 0.007, "complete": true, "stopped_at_first": false}
+{"n": 7, "variant": "tielast", "rc": 0, "nodes": 155635, "tilings": 0, "search_seconds": 0.045, "wall_seconds": 0.051, "complete": true, "stopped_at_first": false}
+{"n": 8, "variant": "tielast", "rc": 0, "nodes": 2258246, "tilings": 0, "search_seconds": 0.995, "wall_seconds": 1.002, "complete": true, "stopped_at_first": false}
+{"n": 9, "variant": "tielast", "rc": 0, "nodes": 48587088, "tilings": 0, "search_seconds": 39.484, "wall_seconds": 39.491, "complete": true, "stopped_at_first": false}

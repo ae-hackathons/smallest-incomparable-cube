@@ -1,0 +1,8 @@
+{
+  "name": "27x27-check-all",
+  "status": "PASS",
+  "detail": "All 8 emitted origin-sorted tilings independently checked. D4 orbit expansion contains 16 distinct geometric arrangements (derived count, not a second symmetry-off C run).",
+  "commands": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14 src/check.py results/logs/count-27x27-final.jsonl"
+  ]
+}

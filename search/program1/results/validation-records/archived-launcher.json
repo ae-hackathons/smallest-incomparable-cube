@@ -1,0 +1,8 @@
+{
+  "name": "archived-launcher",
+  "status": "PASS",
+  "detail": "Final source end-to-end 16-worker archive/launch/reconcile smoke test n=6: 2104 prefixes done; no missing or duplicate completions.",
+  "commands": [
+    "python3 src/launch_parallel.py 6 --workers 16 --seconds 30 > results/logs/launch-smoke-final.json"
+  ]
+}

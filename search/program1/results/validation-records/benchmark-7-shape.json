@@ -1,0 +1,8 @@
+{
+  "name": "benchmark-7-shape",
+  "status": "PASS",
+  "detail": "{'type': 'stats', 'dimension': 3, 'container': [7, 7, 7], 'symmetry': 1, 'volume_prune': 1, 'fit_prune': 1, 'mutant': 0, 'nodes': 16958, 'tilings': 0, 'volume_prunes': 0, 'shape_sets': 26, 'seconds': 0.001448, 'nodes_per_second': 11711327.18, 'status': 'done'}",
+  "commands": [
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 3 7 7 7 --count-all --shape-set-first --seconds 30.0"
+  ]
+}

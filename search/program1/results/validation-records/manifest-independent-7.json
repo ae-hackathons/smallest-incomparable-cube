@@ -1,0 +1,9 @@
+{
+  "name": "manifest-independent-7",
+  "status": "PASS",
+  "detail": "Python and C raw frontiers compared: 5728 entries.",
+  "commands": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14 '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/split_manifest.py' 7 7 7 --depth 2",
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 3 7 7 7 --count-all --prefix-split 2 --seconds 60"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "timestamp_utc": "2026-12-20T17:24:26.415296+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "logical_cpus": 18,
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DElab.async=false",
+    "-Dprofiler=true",
+    "-Dprofiler.threshold=1",
+    "AstraMath/Incomparable/Benchmarks.lean"
+  ],
+  "runs": [
+    {
+      "wall_seconds": 60.23928599990904,
+      "kernel_seconds": [
+        0.557,
+        0.049,
+        0.00575,
+        0.121,
+        1.63,
+        22.3,
+        1.97
+      ],
+      "decide_seconds": [
+        0.527,
+        0.0404,
+        0.0095,
+        0.137,
+        1.56,
+        19.6,
+        2.18
+      ],
+      "profiler_output": "interpretation of Batteries.Util.LibraryNote.libraryNoteExt took 47.8ms\ninterpretation of _private.Batteries.Linter.Frontend.0.Batteries.Linter.initFn._@.Batteries.Linter.Frontend.971841226._hygCtx._hyg.2._boxed took 2.31ms\ninterpretation of Batteries.Linter.UnreachableTactic.ignoreTacticKindsRef took 1.61ms\ninterpretation of Batteries.Linter.UnnecessarySeqFocus.multigoalAttr took 1.81ms\ninterpretation of Mathlib.Linter.linter.directoryDependency took 3.26ms\ninterpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.allowedUnusedTacticExt took 3.95ms\ninterpretation of Mathlib.Tactic.ToAdditive.guessNameExt took 1.19ms\ninterpretation of _private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.2519722026._hygCtx._hyg.2._boxed took 1.19ms\ninterpretation of Mathlib.Tactic.UnfoldBoundary.registerUnfoldBoundaryExt._lam_0._boxed took 1ms\ninterpretation of _private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._lam_4._@.Mathlib.Tactic.Positivity.Core.3395534674._hygCtx._hyg.2._boxed took 1.79ms\nimport took 2.79s\ntactic execution of Lean.Parser.Tactic.decide took 527ms\ntype checking took 557ms\nprocess pre-definitions took 93.5ms\ninterpretation of _private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.docStringLinter._lam_0._boxed took 1ms\nelaboration took 1.07ms\ntactic execution of Lean.Parser.Tactic.decide took 40.4ms\ntype checking took 49ms\nelaboration took 6.32ms\ntactic execution of Lean.Parser.Tactic.decide took 9.5ms\ntype checking took 5.75ms\nelaboration took 1.32ms\ntactic execution of Lean.Parser.Tactic.decide took 137ms\ntype checking took 121ms\nelaboration took 20ms\ntactic execution of Lean.Parser.Tactic.decide took 1.56s\ntype checking took 1.63s\nelaboration took 306ms\ntactic execution of Lean.Parser.Tactic.decide took 19.6s\ntype checking took 22.3s\nelaboration took 4.23s\ntactic execution of Lean.Parser.Tactic.decide took 2.18s\ntype checking took 1.97s\nelaboration took 368ms\n'AstraMath.Incomparable.benchmark_cover20' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_six' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_search4' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search8' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search16' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12_padded' depends on axioms: [propext, Classical.choice]\ncumulative profiling times:\n\tattribute application 0.106ms\n\tdeclTypeLinter 1.96ms\n\telaboration 4.93s\n\tfix level params 0.0363ms\n\timport 2.79s\n\tinitialization 19.7ms\n\tinstantiate metavars 0.0433ms\n\tinterpretation 165ms\n\tlet-to-have transformation 0.0199ms\n\tlinting 1.97ms\n\tmodule linting 0.0107ms\n\tparsing 1.73ms\n\tprocess pre-definitions 94.3ms\n\tshare common exprs 0.174ms\n\tstateful linting 0.121ms\n\ttactic execution 24s\n\ttacticAnalysis 1.13ms\n\ttype checking 26.6s\n\ttypeclass inference 1.86ms\n"
+    },
+    {
+      "wall_seconds": 70.91256320802495,
+      "kernel_seconds": [
+        0.8170000000000001,
+        0.049100000000000005,
+        0.0103,
+        0.126,
+        2.07,
+        23.7,
+        3.51
+      ],
+      "decide_seconds": [
+        0.806,
+        0.062200000000000005,
+        0.009640000000000001,
+        0.177,
+        2.0,
+        25.2,
+        2.39
+      ],
+      "profiler_output": "interpretation of Batteries.Util.LibraryNote.libraryNoteExt took 63.5ms\ninterpretation of _private.Batteries.Linter.Frontend.0.Batteries.Linter.initFn._@.Batteries.Linter.Frontend.971841226._hygCtx._hyg.2._boxed took 2.41ms\ninterpretation of Batteries.Linter.UnreachableTactic.ignoreTacticKindsRef took 2.01ms\ninterpretation of Batteries.Linter.UnnecessarySeqFocus.multigoalAttr took 2.35ms\ninterpretation of Mathlib.Linter.linter.directoryDependency took 5.87ms\ninterpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.allowedUnusedTacticExt took 5.87ms\ninterpretation of Mathlib.Tactic.ToAdditive.guessNameExt took 1.83ms\ninterpretation of Mathlib.Tactic.ToDual.guessNameExt took 1.13ms\ninterpretation of _private.Aesop.Frontend.Extension.0.Aesop.Frontend.initFn._@.Aesop.Frontend.Extension.3818590508._hygCtx._hyg.2._boxed took 1.07ms\ninterpretation of _private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.3685358032._hygCtx._hyg.2._boxed took 1.28ms\ninterpretation of _private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.2519722026._hygCtx._hyg.2._boxed took 1.63ms\ninterpretation of _private.Batteries.Linter.Basic.0.Batteries.Linter.initFn._lam_1._@.Batteries.Linter.Basic.880347739._hygCtx._hyg.2._boxed took 1.2ms\ninterpretation of _private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._lam_1._@.Batteries.Tactic.Trans.3788219280._hygCtx._hyg.2 took 1.08ms\ninterpretation of _private.Mathlib.Tactic.TacticAnalysis.0.Mathlib.TacticAnalysis.initFn._lam_4._@.Mathlib.Tactic.TacticAnalysis.358552301._hygCtx._hyg.2._boxed took 1.05ms\ninterpretation of Mathlib.Tactic.UnfoldBoundary.registerUnfoldBoundaryExt._lam_0._boxed took 1.43ms\ninterpretation of _private.Mathlib.Tactic.GCongr.ForwardAttr.0.Mathlib.Tactic.GCongr.initFn._lam_4._@.Mathlib.Tactic.GCongr.ForwardAttr.242967595._hygCtx._hyg.2._boxed took 1.41ms\ninterpretation of Lean.mkStateFromImportedEntries._at_._private.Mathlib.Tactic.Hint.0.Mathlib.Tactic.Hint.initFn._@.Mathlib.Tactic.Hint.2826036628._hygCtx._hyg.2.spec_0._boxed took 1.31ms\ninterpretation of _private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._lam_4._@.Mathlib.Tactic.Positivity.Core.3395534674._hygCtx._hyg.2._boxed took 4.7ms\ninterpretation of _private.Mathlib.Tactic.Polynomial.Core.0.Mathlib.Tactic.Polynomial.initFn._lam_4._@.Mathlib.Tactic.Polynomial.Core.2526669815._hygCtx._hyg.2._boxed took 1.42ms\nimport took 2.95s\nparsing took 1.87ms\nparsing took 1.41ms\ninterpretation of Batteries.Linter.UnreachableTactic.unreachableTacticLinter._lam_0._boxed took 1.14ms\ntactic execution of Lean.Parser.Tactic.decide took 806ms\ntype checking took 817ms\nprocess pre-definitions took 111ms\ninterpretation of _private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.docStringLinter._lam_0._boxed took 1.25ms\nelaboration took 1.51ms\ntactic execution of Lean.Parser.Tactic.decide took 62.2ms\ntype checking took 49.1ms\nelaboration took 5.38ms\ntactic execution of Lean.Parser.Tactic.decide took 9.64ms\ntype checking took 10.3ms\nelaboration took 1.09ms\ntactic execution of Lean.Parser.Tactic.decide took 177ms\ntype checking took 126ms\nelaboration took 19.7ms\ntactic execution of Lean.Parser.Tactic.decide took 2s\ntype checking took 2.07s\nelaboration took 345ms\ntactic execution of Lean.Parser.Tactic.decide took 25.2s\ntype checking took 23.7s\nelaboration took 3.81s\ntactic execution of Lean.Parser.Tactic.decide took 2.39s\ntype checking took 3.51s\nelaboration took 628ms\n'AstraMath.Incomparable.benchmark_cover20' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_six' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_search4' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search8' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search16' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12_padded' depends on axioms: [propext, Classical.choice]\ncumulative profiling times:\n\tattribute application 0.115ms\n\tdeclTypeLinter 2.55ms\n\telaboration 4.81s\n\tfix level params 0.0421ms\n\timport 2.95s\n\tinitialization 25.4ms\n\tinstantiate metavars 0.0548ms\n\tinterpretation 231ms\n\tlet-to-have transformation 0.0223ms\n\tlinting 2.25ms\n\tmodule linting 0.011ms\n\tparsing 4.35ms\n\tprocess pre-definitions 112ms\n\tshare common exprs 0.196ms\n\tstateful linting 0.155ms\n\ttactic execution 30.6s\n\ttacticAnalysis 1.36ms\n\ttype checking 30.2s\n\ttypeclass inference 2.52ms\n"
+    },
+    {
+      "wall_seconds": 84.88259929209016,
+      "kernel_seconds": [
+        2.54,
+        0.047299999999999995,
+        0.0068200000000000005,
+        0.442,
+        4.3,
+        24.0,
+        2.19
+      ],
+      "decide_seconds": [
+        1.35,
+        0.14400000000000002,
+        0.011,
+        0.654,
+        4.88,
+        29.0,
+        2.41
+      ],
+      "profiler_output": "interpretation of Batteries.Util.LibraryNote.libraryNoteExt took 87.6ms\ninterpretation of _private.Batteries.Linter.Frontend.0.Batteries.Linter.initFn._@.Batteries.Linter.Frontend.971841226._hygCtx._hyg.2._boxed took 2.77ms\ninterpretation of Batteries.Linter.UnreachableTactic.ignoreTacticKindsRef took 2.13ms\ninterpretation of Batteries.Linter.UnnecessarySeqFocus.multigoalAttr took 3.98ms\ninterpretation of Batteries.Tactic.transExt took 1.03ms\ninterpretation of Mathlib.Linter.linter.directoryDependency took 4.19ms\ninterpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.allowedUnusedTacticExt took 33.7ms\ninterpretation of Mathlib.Tactic.ToAdditive.guessNameExt took 1.94ms\ninterpretation of Simps.notationClassAttr took 7.28ms\ninterpretation of Mathlib.Tactic.ToDual.guessNameExt took 1.21ms\ninterpretation of _private.Aesop.Frontend.Extension.0.Aesop.Frontend.initFn._@.Aesop.Frontend.Extension.3818590508._hygCtx._hyg.2._boxed took 1.16ms\ninterpretation of _private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.3685358032._hygCtx._hyg.2._boxed took 1.36ms\ninterpretation of _private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.2519722026._hygCtx._hyg.2._boxed took 1.71ms\ninterpretation of _private.Batteries.Linter.Basic.0.Batteries.Linter.initFn._lam_1._@.Batteries.Linter.Basic.880347739._hygCtx._hyg.2._boxed took 1.26ms\ninterpretation of _private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._lam_1._@.Batteries.Tactic.Trans.3788219280._hygCtx._hyg.2 took 1.11ms\ninterpretation of _private.Mathlib.Tactic.TacticAnalysis.0.Mathlib.TacticAnalysis.initFn._lam_4._@.Mathlib.Tactic.TacticAnalysis.358552301._hygCtx._hyg.2._boxed took 1.1ms\ninterpretation of Mathlib.Tactic.UnfoldBoundary.registerUnfoldBoundaryExt._lam_0._boxed took 1.4ms\ninterpretation of _private.Mathlib.Tactic.GCongr.ForwardAttr.0.Mathlib.Tactic.GCongr.initFn._lam_4._@.Mathlib.Tactic.GCongr.ForwardAttr.242967595._hygCtx._hyg.2._boxed took 1.34ms\ninterpretation of Lean.mkStateFromImportedEntries._at_._private.Mathlib.Tactic.Hint.0.Mathlib.Tactic.Hint.initFn._@.Mathlib.Tactic.Hint.2826036628._hygCtx._hyg.2.spec_0._boxed took 1.33ms\ninterpretation of _private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._lam_4._@.Mathlib.Tactic.Positivity.Core.3395534674._hygCtx._hyg.2._boxed took 2.67ms\ninterpretation of _private.Mathlib.Tactic.Polynomial.Core.0.Mathlib.Tactic.Polynomial.initFn._lam_4._@.Mathlib.Tactic.Polynomial.Core.2526669815._hygCtx._hyg.2._boxed took 2.6ms\ninterpretation of DiscrTreeExt.initializeEnvExt._redArg._lam_1 took 1.93ms\nimport took 4.88s\nparsing took 2.01ms\ninterpretation of Batteries.Linter.UnreachableTactic.unreachableTacticLinter._lam_0._boxed took 1.55ms\ntactic execution of Lean.Parser.Tactic.decide took 1.35s\ntype checking took 2.54s\nprocess pre-definitions took 478ms\ninterpretation of _private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.docStringLinter._lam_0._boxed took 1.37ms\ninterpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.unusedTacticLinter._lam_0._boxed took 5.51ms\nelaboration took 1.4ms\ntactic execution of Lean.Parser.Tactic.decide took 144ms\ntype checking took 47.3ms\nelaboration took 9.56ms\ntactic execution of Lean.Parser.Tactic.decide took 11ms\ntype checking took 6.82ms\nelaboration took 1.37ms\ntactic execution of Lean.Parser.Tactic.decide took 654ms\ntype checking took 442ms\nelaboration took 43.2ms\ntactic execution of Lean.Parser.Tactic.decide took 4.88s\ntype checking took 4.3s\nelaboration took 535ms\ntactic execution of Lean.Parser.Tactic.decide took 29s\ntype checking took 24s\nelaboration took 3.92s\ntactic execution of Lean.Parser.Tactic.decide took 2.41s\ntype checking took 2.19s\nelaboration took 359ms\n'AstraMath.Incomparable.benchmark_cover20' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_six' depends on axioms: [propext]\n'AstraMath.Incomparable.benchmark_search4' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search8' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search16' depends on axioms: [propext, Classical.choice]\n'AstraMath.Incomparable.benchmark_search12_padded' depends on axioms: [propext, Classical.choice]\ncumulative profiling times:\n\tattribute application 0.123ms\n\tdeclTypeLinter 2.61ms\n\telaboration 4.87s\n\tfix level params 0.041ms\n\timport 4.88s\n\tinitialization 25.4ms\n\tinstantiate metavars 0.0527ms\n\tinterpretation 303ms\n\tlet-to-have transformation 0.0218ms\n\tlinting 2.4ms\n\tmodule linting 0.0103ms\n\tparsing 3.07ms\n\tprocess pre-definitions 479ms\n\tshare common exprs 0.185ms\n\tstateful linting 0.135ms\n\ttactic execution 38.4s\n\ttacticAnalysis 1.47ms\n\ttype checking 33.5s\n\ttypeclass inference 2.4ms\n"
+    }
+  ],
+  "medians": [
+    {
+      "theorem": "benchmark_cover20",
+      "nodes": null,
+      "covers": null,
+      "median_kernel_seconds": 0.8170000000000001,
+      "median_decide_seconds": 0.806,
+      "median_decide_plus_kernel_seconds": 1.6230000000000002,
+      "kernel_nodes_per_second": null,
+      "decide_plus_kernel_nodes_per_second": null
+    },
+    {
+      "theorem": "benchmark_six",
+      "nodes": null,
+      "covers": null,
+      "median_kernel_seconds": 0.049,
+      "median_decide_seconds": 0.062200000000000005,
+      "median_decide_plus_kernel_seconds": 0.11130000000000001,
+      "kernel_nodes_per_second": null,
+      "decide_plus_kernel_nodes_per_second": null
+    },
+    {
+      "theorem": "benchmark_search4",
+      "nodes": 16,
+      "covers": 5,
+      "median_kernel_seconds": 0.0068200000000000005,
+      "median_decide_seconds": 0.009640000000000001,
+      "median_decide_plus_kernel_seconds": 0.01782,
+      "kernel_nodes_per_second": 2346.041055718475,
+      "decide_plus_kernel_nodes_per_second": 897.8675645342313
+    },
+    {
+      "theorem": "benchmark_search8",
+      "nodes": 121,
+      "covers": 34,
+      "median_kernel_seconds": 0.126,
+      "median_decide_seconds": 0.177,
+      "median_decide_plus_kernel_seconds": 0.303,
+      "kernel_nodes_per_second": 960.3174603174604,
+      "decide_plus_kernel_nodes_per_second": 399.33993399339937
+    },
+    {
+      "theorem": "benchmark_search12",
+      "nodes": 841,
+      "covers": 233,
+      "median_kernel_seconds": 2.07,
+      "median_decide_seconds": 2.0,
+      "median_decide_plus_kernel_seconds": 4.07,
+      "kernel_nodes_per_second": 406.280193236715,
+      "decide_plus_kernel_nodes_per_second": 206.63390663390663
+    },
+    {
+      "theorem": "benchmark_search16",
+      "nodes": 5776,
+      "covers": 1597,
+      "median_kernel_seconds": 23.7,
+      "median_decide_seconds": 25.2,
+      "median_decide_plus_kernel_seconds": 48.9,
+      "kernel_nodes_per_second": 243.71308016877637,
+      "decide_plus_kernel_nodes_per_second": 118.11860940695297
+    },
+    {
+      "theorem": "benchmark_search12_padded",
+      "nodes": 841,
+      "covers": 233,
+      "median_kernel_seconds": 2.19,
+      "median_decide_seconds": 2.39,
+      "median_decide_plus_kernel_seconds": 4.6,
+      "kernel_nodes_per_second": 384.01826484018267,
+      "decide_plus_kernel_nodes_per_second": 182.82608695652175
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "sanitizers",
+  "status": "PASS",
+  "detail": "AddressSanitizer and UndefinedBehaviorSanitizer: 3x5x9 all 8 tilings and comparator self-test; no diagnostics.",
+  "commands": [
+    "clang -O1 -g -std=c11 -fsanitize=address,undefined -fno-omit-frame-pointer src/incomp.c -o src/incomp-sanitize",
+    "src/incomp-sanitize --dim 3 3 5 9 --count-all > results/logs/sanitize.jsonl 2> results/logs/sanitize.log",
+    "src/incomp-sanitize --self-test > results/logs/sanitize-unit.json"
+  ]
+}

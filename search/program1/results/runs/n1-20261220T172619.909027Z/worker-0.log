@@ -1,0 +1,3 @@
+{"type":"job","id":0,"status":"done","nodes":1,"tilings":0,"seconds":0.000000}
+{"type":"manifest_read","entries_seen":1,"jobs_processed":1}
+{"type":"stats","dimension":3,"container":[1,1,1],"symmetry":1,"volume_prune":1,"fit_prune":1,"mutant":0,"nodes":1,"tilings":0,"volume_prunes":0,"shape_sets":0,"seconds":0.000055,"nodes_per_second":18181.91,"status":"done"}

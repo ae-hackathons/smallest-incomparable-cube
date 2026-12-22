@@ -1,0 +1,2 @@
+{"dims": [10, 10, 10], "extra": ["--print"], "root_candidates": 999, "jobs_reported": 999, "jobs_complete": 999, "jobs_timed_out": 0, "nodes_total_including_root": 1081550714, "solutions_total": 144, "cpu_seconds_sum_of_jobs": 1347.315, "max_job_seconds": 18.056, "wall_seconds": 235.073, "workers": 6, "all_jobs_complete": true}
+python3 src/run_jobs.py 10 10 10 results/cube10_jobs_positive_control  6   1341.72s user 7.74s system 573% cpu 3:55.12 total

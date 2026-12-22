@@ -1,0 +1,20 @@
+# claim run, variant=audit, started 2026-12-20 14:55:44
+$ src/recheck 1 1 1 --first --print --audit   [rc=0, wall 0.02s]
+{"type":"summary","dims":[1,1,1],"mutate":0,"audit":1,"job":-1,"shapes":1,"nodes":1,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 2 2 2 --first --print --audit   [rc=0, wall 0.00s]
+{"type":"summary","dims":[2,2,2],"mutate":0,"audit":1,"job":-1,"shapes":4,"nodes":1,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 3 3 3 --first --print --audit   [rc=0, wall 0.01s]
+{"type":"summary","dims":[3,3,3],"mutate":0,"audit":1,"job":-1,"shapes":10,"nodes":27,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 4 4 4 --first --print --audit   [rc=0, wall 0.01s]
+{"type":"summary","dims":[4,4,4],"mutate":0,"audit":1,"job":-1,"shapes":20,"nodes":217,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 5 5 5 --first --print --audit   [rc=0, wall 0.01s]
+{"type":"summary","dims":[5,5,5],"mutate":0,"audit":1,"job":-1,"shapes":35,"nodes":1340,"solutions":0,"seconds":0.002,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 6 6 6 --first --print --audit   [rc=0, wall 0.04s]
+{"type":"summary","dims":[6,6,6],"mutate":0,"audit":1,"job":-1,"shapes":56,"nodes":12756,"solutions":0,"seconds":0.036,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 7 7 7 --first --print --audit   [rc=0, wall 0.88s]
+{"type":"summary","dims":[7,7,7],"mutate":0,"audit":1,"job":-1,"shapes":84,"nodes":155635,"solutions":0,"seconds":0.873,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 8 8 8 --first --print --audit   [rc=0, wall 28.23s]
+{"type":"summary","dims":[8,8,8],"mutate":0,"audit":1,"job":-1,"shapes":120,"nodes":2258248,"solutions":0,"seconds":28.222,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+$ src/recheck 9 9 9 --first --print --audit   [rc=0, wall 4862.39s]
+{"type":"summary","dims":[9,9,9],"mutate":0,"audit":1,"job":-1,"shapes":165,"nodes":48587228,"solutions":0,"seconds":4862.343,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":0,"tie_last":0}
+# finished 2026-12-20 16:17:15

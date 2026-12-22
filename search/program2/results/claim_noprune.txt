@@ -1,0 +1,20 @@
+# claim run, variant=noprune, started 2026-12-20 14:55:44
+$ src/recheck 1 1 1 --first --print --no-volume-prune   [rc=0, wall 0.03s]
+{"type":"summary","dims":[1,1,1],"mutate":0,"audit":0,"job":-1,"shapes":1,"nodes":1,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 2 2 2 --first --print --no-volume-prune   [rc=0, wall 0.01s]
+{"type":"summary","dims":[2,2,2],"mutate":0,"audit":0,"job":-1,"shapes":4,"nodes":8,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 3 3 3 --first --print --no-volume-prune   [rc=0, wall 0.01s]
+{"type":"summary","dims":[3,3,3],"mutate":0,"audit":0,"job":-1,"shapes":10,"nodes":62,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 4 4 4 --first --print --no-volume-prune   [rc=0, wall 0.00s]
+{"type":"summary","dims":[4,4,4],"mutate":0,"audit":0,"job":-1,"shapes":20,"nodes":392,"solutions":0,"seconds":0.000,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 5 5 5 --first --print --no-volume-prune   [rc=0, wall 0.01s]
+{"type":"summary","dims":[5,5,5],"mutate":0,"audit":0,"job":-1,"shapes":35,"nodes":3897,"solutions":0,"seconds":0.001,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 6 6 6 --first --print --no-volume-prune   [rc=0, wall 0.02s]
+{"type":"summary","dims":[6,6,6],"mutate":0,"audit":0,"job":-1,"shapes":56,"nodes":38685,"solutions":0,"seconds":0.015,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 7 7 7 --first --print --no-volume-prune   [rc=0, wall 0.34s]
+{"type":"summary","dims":[7,7,7],"mutate":0,"audit":0,"job":-1,"shapes":84,"nodes":608367,"solutions":0,"seconds":0.332,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 8 8 8 --first --print --no-volume-prune   [rc=0, wall 9.46s]
+{"type":"summary","dims":[8,8,8],"mutate":0,"audit":0,"job":-1,"shapes":120,"nodes":10798928,"solutions":0,"seconds":9.454,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+$ src/recheck 9 9 9 --first --print --no-volume-prune   [rc=0, wall 295.46s]
+{"type":"summary","dims":[9,9,9],"mutate":0,"audit":0,"job":-1,"shapes":165,"nodes":259371889,"solutions":0,"seconds":295.452,"complete":true,"stopped_at_first":false,"timed_out":false,"no_volume_prune":1,"tie_last":0}
+# finished 2026-12-20 15:00:49

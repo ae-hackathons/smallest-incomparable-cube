@@ -1,0 +1,9 @@
+{
+  "name": "symmetry-4",
+  "status": "PASS",
+  "detail": "[{'type': 'stats', 'dimension': 3, 'container': [4, 4, 4], 'symmetry': 1, 'volume_prune': 1, 'fit_prune': 1, 'mutant': 0, 'nodes': 73, 'tilings': 0, 'volume_prunes': 67, 'shape_sets': 0, 'seconds': 1e-05, 'nodes_per_second': 7299944.41, 'status': 'done'}, {'type': 'stats', 'dimension': 3, 'container': [4, 4, 4], 'symmetry': 0, 'volume_prune': 1, 'fit_prune': 1, 'mutant': 0, 'nodes': 236, 'tilings': 0, 'volume_prunes': 219, 'shape_sets': 0, 'seconds': 1.6e-05, 'nodes_per_second': 14750316.97, 'status': 'done'}]",
+  "commands": [
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 3 4 4 4 --count-all --seconds 180",
+    "'~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp' --dim 3 4 4 4 --count-all --no-symmetry --seconds 180"
+  ]
+}

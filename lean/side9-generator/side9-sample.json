@@ -1,0 +1,35 @@
+{
+  "shape_set_ids": [
+    23,
+    15,
+    2293,
+    4023,
+    381,
+    891,
+    2661,
+    3600,
+    2263,
+    1269,
+    3925,
+    4326,
+    3333,
+    2918,
+    4128,
+    844,
+    4169,
+    4008,
+    1,
+    24
+  ],
+  "selection": "First two entries of each of the eight existing strata, the two largest anchored sampled sets, plus sets 1 and 24. IDs index the certified enumeration including singleton at 0.",
+  "heavy": [
+    {
+      "id": 4169,
+      "nodes": 2193169
+    },
+    {
+      "id": 4008,
+      "nodes": 1367897
+    }
+  ]
+}

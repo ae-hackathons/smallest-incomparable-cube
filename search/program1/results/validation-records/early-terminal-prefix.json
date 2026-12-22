@@ -1,0 +1,8 @@
+{
+  "name": "early-terminal-prefix",
+  "status": "PASS",
+  "detail": "Depth 2 on 1-cube: one complete singleton leaf at depth 1, no non-singleton tiling, manifest reconciled.",
+  "commands": [
+    "python3 src/launch_parallel.py 1 --workers 2 --seconds 5"
+  ]
+}

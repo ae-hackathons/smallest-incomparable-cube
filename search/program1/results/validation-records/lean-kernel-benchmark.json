@@ -1,0 +1,8 @@
+{
+  "name": "lean-kernel-benchmark",
+  "status": "PASS",
+  "detail": "Kernel decide coverage of 135 cells and Fibonacci recursion; exit 0; wall 1.8129s. No proof of incomparability or C completeness is claimed.",
+  "commands": [
+    "lean +leanprover/lean4:v4.37.1 src/KernelBench.lean"
+  ]
+}

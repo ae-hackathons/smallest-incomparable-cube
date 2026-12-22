@@ -1,0 +1,9 @@
+{
+  "name": "known-10cube",
+  "status": "PASS",
+  "detail": "{'ok': True, 'piece_count': 7, 'incomparable': True, 'nontrivial': True}; search stats {'status': 'supplied witness', 'source': 'results/witnesses/10cube-c.json'}",
+  "commands": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14 src/check.py results/witnesses/10cube-c.json",
+    "/opt/homebrew/opt/python@3.14/bin/python3.14 '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/check.py' '~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/results/witnesses/10cube.json'"
+  ]
+}

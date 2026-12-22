@@ -1,0 +1,9 @@
+{
+  "name": "projection-9",
+  "status": "PASS",
+  "detail": "128/28028 distinct subtrees; 484 completed repeats over 599.8s. Estimated subtree nodes 2328199304.8125; serial seconds 234.63901746875. Sampling only, not an exclusion result.",
+  "commands": [
+    "python3 src/project_runtime.py 9 --seconds 600",
+    "# Every generated invocation is archived in results/projection-9-commands.json and results/logs/projection-9-repeat-*.command."
+  ]
+}

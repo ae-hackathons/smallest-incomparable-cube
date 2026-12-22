@@ -1,0 +1,20 @@
+{
+  "revision": "c68e42f8644932a357a3748ff03a666dff0e712b",
+  "sources": {
+    "src/KernelBench.lean": "4a194c33fdada8264ee59af8b6e8540539c52c0b2255d0d91ffb073ec252a6ca",
+    "src/check.py": "9126bf63137049e92e5ed81994a0fefe692ca43647ce9c463e5209b9477bc44d",
+    "src/project_runtime.py": "934455100b5eda371f5a6c3a62daa03c311505f84e1d08f18f1094b829fdd0cf",
+    "src/run_validations.sh": "4f5306f29ff20f7dc7e569fd36fecec6eb1ecfa4c52a8268a7ef2c3aa67f2863",
+    "src/incomp": "ddbfe155ea0fd844255d8d96dbee62f523c81d9d7f510e37511de0688abac201",
+    "src/enum_indep.py": "ed43314d14269737d6c9f7ebc0fcf8a04a8451cf3aca1279d498427d5ce3b92d",
+    "src/README.md": "6f8ad35f6d31a935221a97b0d834e1ee375fdc6f71d1983c93ecadfe63963855",
+    "src/split_manifest.py": "b9eb036d2d0f44b0d306052defec75cb3632958cba6cb16b7c396430e2951529",
+    "src/incomp.c": "c6afd7890e295ff743719cf55e21d3d6b9fd35d89094a0957c983991c213341c",
+    "src/find_known.py": "a45ab4b3562b54e9495695e74ef5c9d85a31e18e7afcd40c459f0ddce47bb39d",
+    "src/main.py": "65eed24c77466fd36331462a6b9a0d27ae9fd2b70f5f85bbca50830e5d8dfb39",
+    "src/incomp-sanitize": "8ecc235d26126ae4a39e517288f148a4beee4dc8539bb135cf531a44faf7b7c4",
+    "src/run_validations.py": "62e75e2f1015b9ee917c7b7c17e189ff8954185527854b75df7733c57d0aeee5",
+    "src/launch_parallel.py": "90c51d3e0ba6a3119e812b097e0a4dec9801ff000f5cd0542702f7e658a2afd3"
+  },
+  "command": "src/run_validations.py squares --lo 1 --hi 26"
+}

@@ -1,0 +1,6 @@
+def AstraMath.Incomparable.SmallestIncomparableCube : Prop :=
+(∃ T, AstraMath.Incomparable.IsIncomparableTiling 10 T ∧ AstraMath.Incomparable.IsNontrivial 10 T) ∧
+  ∀ (n : ℕ),
+    1 ≤ n → n < 10 → ∀ (T : Finset AstraMath.Incomparable.Box), ¬AstraMath.Incomparable.IsIncomparableTiling n T
+AstraMath.Incomparable.smallest_incomparable_cube : AstraMath.Incomparable.SmallestIncomparableCube
+'AstraMath.Incomparable.smallest_incomparable_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

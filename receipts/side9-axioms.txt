@@ -1,0 +1,4 @@
+'AstraMath.Incomparable.no_tiling_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.no_tiling_one_through_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.smallest_incomparable_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.jepsenTenExists_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
