@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:02.684 --> 00:00:06.510
+Here's a ten by ten by ten
+cube cut into seven boxes,
+
+2
+00:00:06.556 --> 00:00:09.864
+and no box fits inside any
+other, even if you turn it.
+
+3
+00:00:11.784 --> 00:00:15.371
+Charles Jepsen found this
+cut in 1986 and guessed
+
+4
+00:00:15.415 --> 00:00:17.594
+that no smaller cube can be cut like that.
+
+5
+00:00:20.205 --> 00:00:21.556
+The rule is simple.
+
+6
+00:00:21.607 --> 00:00:23.425
+Sort each box's sides.
+
+7
+00:00:24.876 --> 00:00:27.890
+If one box is smaller or
+equal in every direction,
+
+8
+00:00:27.938 --> 00:00:30.076
+it fits, and that's not allowed.
+
+9
+00:00:31.705 --> 00:00:33.715
+Two boxes of the same shape fit too.
+
+10
+00:00:35.630 --> 00:00:38.369
+So every pair has to cross: one is longer,
+
+11
+00:00:38.418 --> 00:00:39.600
+the other is wider.
+
+12
+00:00:41.776 --> 00:00:44.566
+Richard Guy put this in his
+book of unsolved problems.
+
+13
+00:00:46.709 --> 00:00:50.759
+Jepsen's smallest box already
+rules out cubes up to side five.
+
+14
+00:00:52.569 --> 00:00:55.339
+That left six, seven, eight and nine.
+
+15
+00:00:56.951 --> 00:01:00.686
+Halfway through, my final search
+for earlier work turned up two
+
+16
+00:01:00.732 --> 00:01:03.521
+preprints from this month
+that settle it by computer.
+
+17
+00:01:05.251 --> 00:01:06.571
+So the answer isn't new.
+
+18
+00:01:08.169 --> 00:01:11.849
+What I could still add is a proof
+a machine checks from end to end.
+
+19
+00:01:14.498 --> 00:01:18.759
+Astra wrote an exhaustive search;
+Claude wrote a second one from scratch,
+
+20
+00:01:18.805 --> 00:01:19.738
+in a different order.
+
+21
+00:01:21.476 --> 00:01:24.806
+Side nine is two point four
+billion steps for the first.
+
+22
+00:01:26.812 --> 00:01:30.252
+Both found nothing below ten, and
+both agree with the preprints.
+
+23
+00:01:33.051 --> 00:01:34.111
+Then Lean.
+
+24
+00:01:35.115 --> 00:01:39.257
+Astra stated the problem in Lean, and
+a fresh Astra and a fresh Claude each
+
+25
+00:01:39.300 --> 00:01:41.985
+checked that the statement
+says what Jepsen meant.
+
+26
+00:01:44.230 --> 00:01:47.159
+The Lean kernel then ran
+the whole search itself:
+
+27
+00:01:47.202 --> 00:01:50.691
+eighteen thousand five hundred
+modules for side nine alone,
+
+28
+00:01:50.734 --> 00:01:52.190
+about a day on this laptop.
+
+29
+00:01:54.744 --> 00:01:57.201
+Every side from one to nine is proved,
+
+30
+00:01:57.247 --> 00:02:00.194
+with Lean's three standard
+axioms and nothing else.
+
+31
+00:02:02.076 --> 00:02:05.601
+I re-ran a random two hundred
+of those modules from source,
+
+32
+00:02:05.643 --> 00:02:07.376
+and every one came out identical.
+
+33
+00:02:10.334 --> 00:02:12.469
+One thing nobody had counted:
+
+34
+00:02:12.513 --> 00:02:16.612
+the ten-cube has exactly one
+hundred forty-four of these tilings,
+
+35
+00:02:16.656 --> 00:02:19.484
+only three once you allow
+rotations and reflections.
+
+36
+00:02:22.351 --> 00:02:25.931
+So Jepsen was right, and
+now a proof checker agrees.
+
+37
+00:02:27.148 --> 00:02:30.558
+The write-up credits the earlier proofs
+and lists what could still be wrong.
+
+38
+00:02:32.876 --> 00:02:33.396
+Thanks!
